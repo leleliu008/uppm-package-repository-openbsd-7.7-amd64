@@ -1,5 +1,5 @@
-summary: File comparison utilities
+summary: A package of several programs related to finding differences between files
 webpage: https://www.gnu.org/software/diffutils
-version: 3.10 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2025.07.24/diffutils-3.10-openbsd-7.7-amd64.release.tar.xz 
-bin-sha: dd6c836d9b8114ce1ca177646b67091fe9d11cc9563132d03262b1f63050c7f5
+version: 3.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2026.12.25/diffutils-3.12-openbsd-7.7-amd64.release.tar.xz
+bin-sha: e1e29a681440f5c75cadef19d16e889a6770c1ac1be7d3dd613c80b6936b239f

@@ -1,5 +1,5 @@
-summary: Utility that provides fast incremental file transfer
+summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
-version: 3.4.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2025.07.24/rsync-3.4.1-openbsd-7.7-amd64.release.tar.xz 
-bin-sha: e3a77e92d375d6143047a2a99e57ddbf3e89fdc4b1a715df1e3c06ab4a5ff221
+version: 3.5.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2026.12.25/rsync-3.5.2-openbsd-7.7-amd64.release.tar.xz
+bin-sha: d49ad3e91dcf0bd6a67e167bc0a53c808de91f7f614ad5b040c431388e6e653b

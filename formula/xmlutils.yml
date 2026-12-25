@@ -1,5 +1,5 @@
 summary: A collections of command-line utilities provided by libxml2
-webpage: http://xmlsoft.org
-version: 2.13.5 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2025.07.24/xmlutils-2.13.5-openbsd-7.7-amd64.release.tar.xz 
-bin-sha: 965a36bde0b82613098c4274d3bbb95c31aa2a52b04600555036a9d6a319a5fe
+webpage: https://gitlab.gnome.org/GNOME/libxml2
+version: 2.15.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2026.12.25/xmlutils-2.15.3-openbsd-7.7-amd64.release.tar.xz
+bin-sha: a6e622894acae03ec19c388595a2b1bce84a253662001f64bdd1b13d1b19b143

@@ -1,5 +1,5 @@
 summary: A command-line tool for interacting with SQLite databases
 webpage: https://sqlite.org/
-version: 3.49.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2025.07.24/sqlite3-3.49.1-openbsd-7.7-amd64.release.tar.xz 
-bin-sha: d699cff27c33eaf46f4be88895c294d38e59ea105bc2dd2255a9a9416257e41d
+version: 3.51.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2026.12.25/sqlite3-3.51.2-openbsd-7.7-amd64.release.tar.xz
+bin-sha: fc3a1accd0c8f057fa5134c4c2ab74fac4aaf7704f967144ea9ea674fccd8735
