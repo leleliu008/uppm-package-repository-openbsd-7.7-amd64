@@ -1,5 +1,5 @@
 summary: A small build system with a focus on speed
 webpage: https://ninja-build.org/
 version: 1.13.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2026.12.25/ninja-1.13.2-openbsd-7.7-amd64.release.tar.xz
-bin-sha: 120833cbe0615ad8358faccfb9bdbe1f9b65903fa7736c0748c49447cad3fa43
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2027.01.01/ninja-1.13.2-openbsd-7.7-amd64.release.tar.xz
+bin-sha: 0462cf1be83be819792febb400b416ccb0ac404fe421d8a4024ace1b354d0167

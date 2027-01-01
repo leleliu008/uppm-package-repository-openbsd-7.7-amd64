@@ -1,5 +1,5 @@
 summary: A modern diagram scripting language that turns text to diagrams
 webpage: https://github.com/d2lang/d2
 version: 0.12.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2026.12.25/d2-0.12.0-openbsd-7.7-amd64.release.tar.xz
-bin-sha: b954ec101576eacecfb952cbc5cb03c76af840b160742a03e543f4ae59c55f7e
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.7-amd64/releases/download/2027.01.01/d2-0.12.0-openbsd-7.7-amd64.release.tar.xz
+bin-sha: f562c3eca00db74b07c37662077b0a4e7407f358b5d6b6185b32fdce79fb242e
